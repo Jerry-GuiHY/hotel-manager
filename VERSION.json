@@ -1,0 +1,8 @@
+{
+  "app_version": "2.0.0-RC2",
+  "schema_version": 8,
+  "stage": "RC2",
+  "runtime": "python-3.13.7-embed-amd64",
+  "channel": "candidate",
+  "build_time": "2026-12-04"
+}

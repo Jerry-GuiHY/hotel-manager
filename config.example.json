@@ -1,0 +1,7 @@
+{
+  "port": 8765,
+  "data_dir": "data",
+  "operator": { "name": "", "role": "" },
+  "backup": { "keep_daily": 7 },
+  "ui": { "page_size": 50 }
+}

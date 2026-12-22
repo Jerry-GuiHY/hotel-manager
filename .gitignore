@@ -1,0 +1,44 @@
+# Local business records and machine settings
+/data/
+/数据/
+/config.json
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite*
+*.conference
+*.bak
+*.log
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.zip
+*.pdf
+
+# Portable builds, dependencies and caches
+/dist/
+/runtime/
+/wheels/
+*.whl
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Only publish reviewed manuals and their demo screenshots
+/docs/*
+!/docs/开发需求说明.md
+!/docs/功能目录对照表.md
+!/docs/回归测试报告.md
+!/docs/用户操作手册.md
+!/docs/界面截图/
+/docs/界面截图/*
+!/docs/界面截图/05-房型与房源录入.png
+!/docs/界面截图/12-字段设置.png
